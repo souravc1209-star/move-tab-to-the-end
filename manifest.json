@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Move Tab to the End",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Built for people who use vertical tabs. Right-click a tab to move it to the bottom of the list without dragging.",
   "permissions": [
     "contextMenus"
